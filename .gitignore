@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Rosalind datasets
+inputs/
+rosalind_*.txt
+input.txt
